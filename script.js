@@ -92,6 +92,77 @@
     }, { passive: true });
   }
 
+  function observeAnimation(element, animation) {
+    if (!element) return;
+
+    let isVisible = true;
+    const syncPlayback = () => {
+      if (isVisible && !document.hidden) animation.play();
+      else animation.pause();
+    };
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(([entry]) => {
+        isVisible = entry.isIntersecting;
+        syncPlayback();
+      }, { threshold: 0.08 });
+      observer.observe(element);
+    }
+
+    document.addEventListener("visibilitychange", syncPlayback);
+    syncPlayback();
+  }
+
+  function setupMotion() {
+    if (reducedMotionQuery.matches) return;
+
+    root.classList.add("motion-ready");
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => root.classList.add("motion-entered"));
+    });
+
+    const revealElements = [...document.querySelectorAll("[data-reveal]")];
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-revealed");
+          observer.unobserve(entry.target);
+        });
+      }, { rootMargin: "0px 0px -8%", threshold: 0.06 });
+
+      revealElements.forEach((element) => revealObserver.observe(element));
+    } else revealElements.forEach((element) => element.classList.add("is-revealed"));
+
+    if (!("animate" in Element.prototype)) return;
+
+    document.querySelectorAll(".flow-line span").forEach((packet, index) => {
+      const distance = Math.max(0, packet.parentElement.clientWidth - packet.clientWidth);
+      const animation = packet.animate([
+        { transform: "translateX(0)" },
+        { transform: `translateX(${distance}px)` }
+      ], {
+        duration: 1700 + index * 220,
+        iterations: Infinity,
+        easing: "linear"
+      });
+      observeAnimation(document.querySelector("[data-system-map]"), animation);
+    });
+
+    const cacheRing = document.querySelector(".cache-ring");
+    if (cacheRing) {
+      const cacheAnimation = cacheRing.animate([
+        { transform: "rotate(0deg)" },
+        { transform: "rotate(360deg)" }
+      ], {
+        duration: 14000,
+        iterations: Infinity,
+        easing: "linear"
+      });
+      observeAnimation(document.querySelector(".cache-diagram"), cacheAnimation);
+    }
+  }
+
   function setupResumeViewer() {
     const modal = document.querySelector("[data-resume-modal]");
     const openers = [...document.querySelectorAll("[data-resume-open]")];
@@ -136,7 +207,6 @@
       const menuToggle = document.querySelector("[data-menu-toggle]");
       const menu = document.querySelector("[data-nav-menu]");
       if (menuToggle?.getAttribute("aria-expanded") === "true") {
-        returnFocus = menuToggle;
         menuToggle.setAttribute("aria-expanded", "false");
         menuToggle.setAttribute("aria-label", "Open navigation menu");
         menu?.classList.remove("is-open");
@@ -237,23 +307,63 @@
     compact.addEventListener("change", update);
   }
 
+  function setupCursor() {
+    const cursor = document.querySelector("[data-cursor]");
+    if (!cursor || reducedMotionQuery.matches || !finePointerQuery.matches) return;
+
+    let targetX = window.innerWidth / 2;
+    let targetY = window.innerHeight / 2;
+    let ringX = targetX;
+    let ringY = targetY;
+    let frameId = 0;
+
+    const render = () => {
+      ringX += (targetX - ringX) * 0.18;
+      ringY += (targetY - ringY) * 0.18;
+      cursor.style.setProperty("--cursor-x", `${targetX}px`);
+      cursor.style.setProperty("--cursor-y", `${targetY}px`);
+      cursor.style.setProperty("--ring-x", `${ringX}px`);
+      cursor.style.setProperty("--ring-y", `${ringY}px`);
+      frameId = window.requestAnimationFrame(render);
+    };
+
+    const setInteractiveState = (event) => {
+      const interactive = event.target.closest("a, button, [role='button'], input, textarea, select");
+      cursor.classList.toggle("is-interactive", Boolean(interactive));
+    };
+
+    window.addEventListener("pointermove", (event) => {
+      if (event.pointerType !== "mouse") return;
+      root.classList.add("cursor-enabled");
+      targetX = event.clientX;
+      targetY = event.clientY;
+      cursor.classList.add("is-visible");
+      setInteractiveState(event);
+    }, { passive: true });
+
+    document.addEventListener("pointerdown", () => cursor.classList.add("is-pressed"));
+    document.addEventListener("pointerup", () => cursor.classList.remove("is-pressed"));
+    document.documentElement.addEventListener("pointerleave", () => cursor.classList.remove("is-visible"));
+    document.documentElement.addEventListener("pointerenter", () => cursor.classList.add("is-visible"));
+    window.addEventListener("blur", () => cursor.classList.remove("is-visible"));
+
+    frameId = window.requestAnimationFrame(render);
+    window.addEventListener("pagehide", () => window.cancelAnimationFrame(frameId), { once: true });
+  }
+
   function init() {
     setupNavigation();
     setupArchitecturePanels();
-    const queue = document.querySelector("[data-queue]");
-    const read = document.querySelector("[data-cache-read]");
-    read.addEventListener("click", () => {
-      const hit = queue.lastElementChild;
-      queue.prepend(hit);
-      const next = queue.lastElementChild.textContent;
-      read.textContent = `Read key ${next}`;
-      document.querySelector("[data-queue-status]").textContent =
-        `${hit.textContent} moved to most recent. ${next} is next for eviction.`;
-    });
     setupResumeViewer();
     setupVisitorCount();
 
-
+    try {
+      setupCursor();
+      setupMotion();
+    } catch (error) {
+      // Motion is progressive enhancement: the portfolio remains fully visible and usable.
+      console.warn("Optional motion could not be initialized.", error);
+    }
   }
 
   if (document.readyState === "loading") {
