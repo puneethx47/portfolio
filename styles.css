@@ -44,11 +44,11 @@ h3 { line-height:1.2; font-size:1.45rem; letter-spacing:-.035em }
 .section,.contact { padding:clamp(3rem,5vw,5rem) 0; border-top:1px solid var(--line) }
 .projects,.expertise,.credentials { background:#edf1e7 }
 .section-heading { max-width:48rem; margin-bottom:2rem }
-.case-study,.experience-layout,.about-layout,.contact-shell { display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:start }
+.case-study,.about-layout,.contact-shell { display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:start }
 .case-study { background:var(--paper); border:1px solid var(--line);border-radius:1.2rem;padding:clamp(1.1rem,3vw,2.5rem);margin:1rem 0 }
 .case-study-cache .case-copy {grid-column:1;grid-row:1}
 .case-study h3 {font:400 clamp(2rem,3.2vw,3rem)/1.15 "Instrument Serif",Georgia,serif;margin:.6rem 0}
-.case-eyebrow,.role-meta,.ai-project-top,.tech-row,.role-stack {display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
+.case-eyebrow,.ai-project-top,.tech-row,.role-stack {display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
 .case-eyebrow,.role-meta,.project-access {color:var(--muted)}
 .case-facts dt,.company {font-weight:700}
 .case-facts dd {margin:0 0 .8rem}
@@ -65,15 +65,73 @@ h3 { line-height:1.2; font-size:1.45rem; letter-spacing:-.035em }
 .cache-results,.banking-services {display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}
 .cache-results span,.banking-service {background:#fff9;border:1px solid #b0bad8;padding:.5rem;border-radius:.35rem}
 .cache-results b,.ttl-rail b {margin-left:.5rem}.banking-service span {font-size:.8rem}
-.supporting-heading,.timeline-entry,.ai-project-card,.expertise-group,.principle,.credential,.learning-note {padding:1.4rem 0;border-top:1px solid var(--line)}
+.supporting-heading,.ai-project-card,.expertise-group,.principle,.credential,.learning-note {padding:1.4rem 0;border-top:1px solid var(--line)}
 .supporting-project,.credential-links a,.project-link {font-weight:600}
 .supporting-project {display:block;border-bottom:1px solid var(--line);padding:1rem 0;text-decoration:none}
 .supporting-project small {margin-left:1rem}.supporting-project p {font-weight:400}
 .supporting-number,.supporting-project i,.expertise-top>span,.principle-number,.ai-project-index,.credential-type {display:none}
 .ai-project-grid,.expertise-grid,.credentials-layout {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}
-.ai-project-top,.role-meta {margin-bottom:.75rem} .ai-project-card h3,.expertise-group h3,.principle h3 {margin-bottom:.75rem}
+.ai-project-top,.ai-project-card h3,.expertise-group h3,.principle h3 {margin-bottom:.75rem}
 .ai-project-features,.role-details,.expertise-group ul {padding-left:1.25rem}
-.learning-note {margin-top:1rem}.company,.about-statement p,.contact-copy p,.project-access {margin:.8rem 0}
+.learning-note {margin-top:1rem}.about-statement p,.contact-copy p,.project-access {margin:.8rem 0}
+
+.experience {
+  padding-block: clamp(2rem, 4vw, 3.5rem);
+}
+
+.experience-intro {
+  margin-bottom: 1.35rem;
+}
+
+.experience-intro h2 {
+  margin-bottom: .65rem;
+}
+
+.experience-role {
+  display: grid;
+  grid-template-columns: minmax(13rem, 1fr) minmax(0, 2.8fr);
+  gap: clamp(1.5rem, 3vw, 2.75rem);
+  align-items: start;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.experience-role:last-child {
+  padding-bottom: 0;
+}
+
+.role-header .company {
+  margin-top: .35rem;
+}
+
+.role-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .1rem .75rem;
+  margin-top: .5rem;
+  font-size: .9rem;
+}
+
+.role-meta .role-date {
+  align-self: center;
+}
+
+.role-body {
+  max-width: 82ch;
+}
+
+.role-details {
+  margin-block: .6rem .8rem;
+}
+
+@media (max-width: 720px) {
+  .experience-role {
+    grid-template-columns: 1fr;
+    gap: .7rem;
+    padding-top: 1rem;
+  }
+}
+
 .contact {background:#e1e8bf}.contact-list {display:grid}.contact-list a,.contact-list button {background:none;border:0;border-bottom:1px solid #a2b396;padding:1rem 0;text-align:left;text-decoration:none;display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
 .contact-list i {display:none}.site-footer {justify-content:space-between;padding:1.5rem 0;font-size:.85rem}.site-footer .brand-mark {display:none}
 @media(max-width:900px){
@@ -83,7 +141,7 @@ h3 { line-height:1.2; font-size:1.45rem; letter-spacing:-.035em }
   .ai-project-grid,.expertise-grid,.credentials-layout {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:680px){
-  .cover,.case-study,.experience-layout,.about-layout,.contact-shell,.ai-project-grid,.expertise-grid,.credentials-layout {grid-template-columns:1fr}
+  .cover,.case-study,.about-layout,.contact-shell,.ai-project-grid,.expertise-grid,.credentials-layout {grid-template-columns:1fr}
   .cover {gap:2rem;padding:2.25rem 0}.cover h1 {margin:.6rem 0;font-size:clamp(4.2rem,16vw,6rem)}
   .cover-actions {margin-top:1.3rem;gap:.8rem}.cover-actions>* {font-size:.94rem}
   .portrait {max-width:25rem;width:100%;margin:auto}.portrait-image {aspect-ratio:1.65}
