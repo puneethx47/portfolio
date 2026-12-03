@@ -136,6 +136,7 @@
       const menuToggle = document.querySelector("[data-menu-toggle]");
       const menu = document.querySelector("[data-nav-menu]");
       if (menuToggle?.getAttribute("aria-expanded") === "true") {
+        returnFocus = menuToggle;
         menuToggle.setAttribute("aria-expanded", "false");
         menuToggle.setAttribute("aria-label", "Open navigation menu");
         menu?.classList.remove("is-open");

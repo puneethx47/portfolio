@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f9faf4">
+  <meta name="theme-color" content="#0a1720">
   <meta name="description" content="Puneeth R is a Java Backend Engineer in Bengaluru with 4+ years of experience in Spring Boot, banking APIs, microservices, Kafka, and SQL.">
   <meta name="author" content="Puneeth R">
   <meta name="robots" content="index, follow">
@@ -12,10 +12,7 @@
   <!-- Update this canonical URL if the portfolio moves to a different deployment domain. -->
   <link rel="canonical" href="https://puneethx47.github.io/portfolio/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=portfolio-work">
+  <link rel="stylesheet" href="styles.css?v=immersive">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Puneeth R — Java Backend Engineer">
@@ -50,13 +47,9 @@
 }
   </script>
 
-  <script defer src="script.js?v=portfolio-work"></script>
+  <script defer src="script.js?v=immersive"></script>
 </head>
 <body>
-  <div class="cursor" aria-hidden="true" data-cursor>
-    <span class="cursor-ring"></span>
-    <span class="cursor-dot"></span>
-  </div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header" data-header>
@@ -86,23 +79,45 @@
 
   <main id="main-content">
     <section id="top" class="cover" aria-labelledby="hero-title">
-      <div class="cover-copy">
-        <p class="discipline">Java backend engineer</p>
-        <h1 id="hero-title">Puneeth <em>R.</em></h1>
-        <p class="intro">I build Java and Spring Boot services for banking and lending.</p>
-        <div class="cover-actions"><a class="solid" href="#java-cache-case-study">Explore the cache case study</a><button type="button" data-resume-open>View résumé</button></div>
+      <div class="cover-scene" aria-hidden="true">
+        <img src="assets/hero-assembly.webp" alt="" width="1536" height="1024" fetchpriority="high">
       </div>
-      <figure class="portrait"><div class="portrait-image"><img src="assets/puneeth.webp" alt="Puneeth R" width="850" height="850"></div><figcaption><span>Puneeth R</span><span>Bengaluru, India</span></figcaption></figure>
+      <div class="cover-shell">
+        <div class="cover-copy">
+          <p class="discipline">Puneeth R · Bengaluru, India</p>
+          <h1 id="hero-title">Java backend<br>engineering<span>.</span></h1>
+          <p class="intro">I build Spring Boot services for banking and lending, from loan workflows to data and service integration.</p>
+          <div class="cover-actions">
+            <a class="solid" href="#java-cache-case-study">Explore the cache case study</a>
+            <button type="button" data-resume-open>View résumé</button>
+          </div>
+        </div>
+      </div>
     </section>
+
     <section class="section projects" id="projects" aria-labelledby="projects-title">
       <div class="section-shell">
         <div class="section-heading projects-heading" data-reveal>
           <p class="section-label">Backend projects</p>
           <h2 id="projects-title">Selected backend work</h2>
-          <p>Backend projects exploring concurrency, service boundaries, and API design, with public source and private case studies clearly identified.</p>
+          <p>Two case studies in concurrency, service boundaries, and API design.</p>
         </div>
 
         <article class="case-study case-study-cache" id="java-cache-case-study" aria-labelledby="java-cache-title" tabindex="-1" data-reveal>
+          <div class="case-copy">
+            <div class="case-eyebrow"><span>Caching &amp; concurrency</span><span class="status-chip status-neutral">Public source</span></div>
+            <h3 id="java-cache-title">LRU Cache with TTL</h3>
+            <p class="case-lede">A thread-safe Java cache with least-recently-used eviction, per-entry expiry, and Spring Boot endpoints for asynchronous workload measurement.</p>
+            <dl class="case-facts case-facts-compact">
+              <div><dt>Design trade-off</dt><dd>Cache hits update the eviction order, so they take the write lock. That keeps eviction order consistent, but it limits how many reads can run at once.</dd></div>
+              <div><dt>How to verify</dt><dd>Run the <a class="case-evidence-link" href="https://github.com/puneethx47/lru-cache#try-the-workload-api">documented workload</a> to measure throughput, cache hits and misses, and p50, p95, and p99 latency.</dd></div>
+            </dl>
+            <div class="case-footer">
+              <div class="tech-row"><span>Spring Boot</span><span>Concurrency</span><span>Java</span></div>
+              <a class="project-link" href="https://github.com/puneethx47/lru-cache" target="_blank" rel="noopener noreferrer" aria-label="View the LRU Cache with TTL source code on GitHub">View repository</a>
+            </div>
+          </div>
+
           <details class="architecture-panel" data-architecture open>
             <summary>Cache read path<span aria-hidden="true">+</span></summary>
             <figure class="cache-diagram" aria-labelledby="cache-diagram-title">
@@ -127,20 +142,6 @@
             </div>
           </figure>
           </details>
-
-          <div class="case-copy">
-            <div class="case-eyebrow"><span>Caching &amp; concurrency</span><span class="status-chip status-neutral">Public source</span></div>
-            <h3 id="java-cache-title">LRU Cache with TTL</h3>
-            <p class="case-lede">A thread-safe Java cache with least-recently-used eviction, per-entry expiry, and Spring Boot endpoints for asynchronous workload measurement.</p>
-            <dl class="case-facts case-facts-compact">
-              <div><dt>Design trade-off</dt><dd>Cache hits update the eviction order, so they take the write lock. That keeps eviction order consistent, but it limits how many reads can run at once.</dd></div>
-              <div><dt>How to verify</dt><dd>Run the <a class="case-evidence-link" href="https://github.com/puneethx47/lru-cache#try-the-workload-api">documented workload</a> to measure throughput, cache hits and misses, and p50, p95, and p99 latency.</dd></div>
-            </dl>
-            <div class="case-footer">
-              <div class="tech-row"><span>Spring Boot</span><span>Concurrency</span><span>Java</span></div>
-              <a class="project-link" href="https://github.com/puneethx47/lru-cache" target="_blank" rel="noopener noreferrer" aria-label="View the LRU Cache with TTL source code on GitHub">View repository <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
         </article>
 
         <article class="case-study case-study-banking" data-reveal>
@@ -197,22 +198,23 @@
     </section>
 
     <section class="section experience" id="experience" aria-labelledby="experience-title">
-      <div class="section-shell experience-layout">
-        <div class="experience-intro" data-reveal>
+      <div class="section-shell">
+        <div class="section-heading experience-intro" data-reveal>
           <p class="section-label">Experience</p>
           <h2 id="experience-title">Banking &amp; lending</h2>
           <p>4+ years at Sensei Technologies, contributing to enterprise Java applications and core banking and lending workflows.</p>
         </div>
 
-        <div class="timeline">
-          <article class="timeline-entry" data-reveal>
-            <div class="timeline-marker" aria-hidden="true"><span></span></div>
+        <article class="experience-role" data-reveal>
+          <header class="role-header">
+            <h3>Software Engineer</h3>
+            <p class="company">Sensei Technologies Pvt. Ltd.</p>
             <div class="role-meta">
               <span class="role-date">Jul 2022 — Present</span>
               <span>Bengaluru, India · Full-time</span>
             </div>
-            <h3>Software Engineer</h3>
-            <p class="company">Sensei Technologies Pvt. Ltd.</p>
+          </header>
+          <div class="role-body">
             <p class="role-summary">Contributing to Encore Banking, a core banking and lending platform, with a focus on backend workflows, data performance, and service reliability.</p>
             <ul class="role-details">
               <li>Contributed to loan disbursements, repayments, prepayments, pre-closures, and transaction reversals.</li>
@@ -221,32 +223,34 @@
               <li>Integrated Kafka messaging and applied Resilience4j circuit breaker and retry patterns.</li>
             </ul>
             <div class="role-stack"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>MySQL</span><span>Resilience4j</span></div>
-          </article>
+          </div>
+        </article>
 
-          <article class="timeline-entry timeline-entry-past" data-reveal>
-            <div class="timeline-marker" aria-hidden="true"><span></span></div>
+        <article class="experience-role" data-reveal>
+          <header class="role-header">
+            <h3>Software Engineer Intern</h3>
+            <p class="company">Sensei Technologies Pvt. Ltd.</p>
             <div class="role-meta">
               <span class="role-date">Mar 2022 — Jun 2022</span>
               <span>Bengaluru, India · Internship</span>
             </div>
-            <h3>Software Engineer Intern</h3>
-            <p class="company">Sensei Technologies Pvt. Ltd.</p>
+          </header>
+          <div class="role-body">
             <p class="role-summary">Built a foundation in Java application development, object-relational mapping, database constraints, and client-to-service integration.</p>
             <ul class="role-details">
               <li>Worked with ORM patterns and relational database fundamentals.</li>
               <li>Developed frontend components and connected them to Java backend services.</li>
             </ul>
             <div class="role-stack"><span>Java</span><span>AngularJS</span><span>REST</span><span>Databases</span></div>
-          </article>
-        </div>
+          </div>
+        </article>
       </div>
     </section>
 
     <section class="section ai-projects" id="ai-projects" aria-labelledby="ai-projects-title">
       <div class="section-shell">
         <div class="section-heading projects-heading" data-reveal>
-          <p class="section-label">AI projects</p>
-          <h2 id="ai-projects-title">Agents with a purpose.</h2>
+          <h2 id="ai-projects-title">AI projects</h2>
           <p>Research, browser tools, and MCP integrations. Focused portfolio projects with their current scope clearly shown.</p>
         </div>
 
@@ -312,8 +316,7 @@
       <div class="section-shell">
         <div class="section-heading heading-split" data-reveal>
           <div>
-            <p class="section-label">Toolkit</p>
-            <h2 id="skills-title">A focused backend toolkit.</h2>
+            <h2 id="skills-title">Engineering toolkit</h2>
           </div>
           <p>The technologies I use to build APIs, connect services, and work with data.</p>
         </div>
@@ -373,6 +376,9 @@
           <p>Experience with Angular and delivery workflows helps me follow a feature from the interface through to its service, database, and release.</p>
           <p class="about-education">B.E. Mechanical Engineering · The Oxford College of Engineering · 2021</p>
         </div>
+        <figure class="portrait">
+          <img src="assets/puneeth.webp" alt="Puneeth R" width="850" height="850" loading="lazy">
+        </figure>
         <div class="principles" aria-label="How I approach engineering" data-reveal>
           <article class="principle"><span class="principle-number">01</span><div><h3>Understand the workflow</h3><p>Start with the banking rules, data, and failure paths the service must support.</p></div></article>
           <article class="principle"><span class="principle-number">02</span><div><h3>Make behavior clear</h3><p>Use explicit API contracts, deliberate service boundaries, and useful feedback.</p></div></article>
@@ -393,7 +399,7 @@
             <p>Udemy</p>
             <h3>Master Microservices with Spring Boot, Docker &amp; Kubernetes</h3>
             <div class="credential-links">
-              <a href="assets/master-microservices-spring-boot-docker-kubernetes-certificate.pdf" target="_blank" rel="noopener noreferrer" aria-label="View the Master Microservices with Spring Boot, Docker and Kubernetes certificate">View credential <span aria-hidden="true">↗</span></a>
+              <a href="assets/master-microservices-spring-boot-docker-kubernetes-certificate.pdf" target="_blank" rel="noopener noreferrer" aria-label="View the Master Microservices with Spring Boot, Docker and Kubernetes certificate">View credential</a>
             </div>
           </div>
           <span class="credential-type">Certification</span>
@@ -405,7 +411,7 @@
             <p>Udemy</p>
             <h3>AI Engineer Agentic Track: The Complete Agent &amp; MCP Course</h3>
             <div class="credential-links">
-              <a href="assets/ai-engineer-agentic-track-certificate.pdf" target="_blank" rel="noopener noreferrer" aria-label="View the AI Engineer Agentic Track certificate">View credential <span aria-hidden="true">↗</span></a>
+              <a href="assets/ai-engineer-agentic-track-certificate.pdf" target="_blank" rel="noopener noreferrer" aria-label="View the AI Engineer Agentic Track certificate">View credential</a>
             </div>
           </div>
           <span class="credential-type">Certification</span>
@@ -420,7 +426,7 @@
           <p class="section-label">Contact</p>
           <h2 id="contact-title">Let's talk<br><span>backend.</span></h2>
           <p>I'm open to Java backend engineering roles where banking domain knowledge, reliable APIs, and thoughtful systems design matter.</p>
-          <a class="button button-accent magnetic" href="mailto:puneethr1954@gmail.com">Email Puneeth <span aria-hidden="true">↗</span></a>
+          <a class="solid" href="mailto:puneethr1954@gmail.com">Email Puneeth</a>
         </div>
 
         <div class="contact-list" data-reveal>
