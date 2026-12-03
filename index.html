@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171813">
+  <meta name="theme-color" content="#f9faf4">
   <meta name="description" content="Puneeth R is a Java Backend Engineer in Bengaluru with 4+ years of experience in Spring Boot, banking APIs, microservices, Kafka, and SQL.">
   <meta name="author" content="Puneeth R">
   <meta name="robots" content="index, follow">
@@ -14,8 +14,8 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261203-case-study">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=portfolio-work">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Puneeth R — Java Backend Engineer">
@@ -50,7 +50,7 @@
 }
   </script>
 
-  <script defer src="script.js?v=20261107-cursor"></script>
+  <script defer src="script.js?v=portfolio-work"></script>
 </head>
 <body>
   <div class="cursor" aria-hidden="true" data-cursor>
@@ -62,7 +62,7 @@
   <header class="site-header" data-header>
     <nav class="nav-shell" aria-label="Primary navigation">
       <a class="brand" href="#top" aria-label="Puneeth R — back to top">
-        <span class="brand-mark" aria-hidden="true">PR</span>
+        <span class="brand-mark" aria-hidden="true">pr.</span>
         <span class="brand-name">Puneeth R</span>
       </a>
 
@@ -79,154 +79,26 @@
           <a href="#about" data-nav-link>About</a>
           <button class="nav-resume-trigger" type="button" data-resume-open>Résumé</button>
         </div>
-        <a class="nav-cta" href="#contact" data-nav-link>Get in touch <span aria-hidden="true">↗</span></a>
+        <a class="nav-cta" href="#contact" data-nav-link>Get in touch</a>
       </div>
     </nav>
   </header>
 
   <main id="main-content">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
-      <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
-
-      <div class="hero-shell">
-        <div class="hero-copy">
-          <div class="hero-kicker" data-hero-item>
-            <span>Puneeth R</span>
-            <span class="kicker-divider" aria-hidden="true"></span>
-            <span>Java Backend Engineer</span>
-          </div>
-
-          <h1 class="hero-title" id="hero-title">
-            <span class="title-line"><span>Java backend.</span></span>
-            <span class="title-line title-line-accent"><span>Banking expertise.</span></span>
-          </h1>
-
-          <p class="hero-intro" data-hero-item>I build Java and Spring Boot services for banking and lending.</p>
-
-          <div class="hero-actions" data-hero-item>
-            <a class="button button-primary magnetic" href="#java-cache-case-study">See the Java cache case study <span aria-hidden="true">↓</span></a>
-            <button class="button button-secondary magnetic" type="button" data-resume-open>View résumé <span aria-hidden="true">↗</span></button>
-          </div>
-
-          <div class="hero-meta" data-hero-item>
-            <div>
-              <span class="meta-label">Based in</span>
-              <span class="meta-value">Bengaluru, India</span>
-            </div>
-            <div>
-              <span class="meta-label">Experience</span>
-              <span class="meta-value">4+ years</span>
-            </div>
-            <div class="meta-status">
-              <span class="meta-label">Current status</span>
-              <span class="meta-value status-value"><i aria-hidden="true"></i> Open to backend roles</span>
-            </div>
-          </div>
-        </div>
-
-        <figure class="system-map" aria-labelledby="system-map-title" data-system-map>
-          <figcaption class="system-map-header">
-            <span class="diagram-index">BACKEND / 01</span>
-            <span id="system-map-title">Request-to-event flow</span>
-            <span class="diagram-live">Architecture sketch</span>
-          </figcaption>
-
-          <div class="system-stage">
-            <div class="flow-line flow-line-a" aria-hidden="true"><span></span></div>
-            <div class="flow-line flow-line-b" aria-hidden="true"><span></span></div>
-            <div class="flow-line flow-line-c" aria-hidden="true"><span></span></div>
-
-            <div class="system-node node-client">
-              <span class="node-number">01</span>
-              <strong>Request</strong>
-              <small>REST / JSON</small>
-            </div>
-
-            <div class="system-node node-core">
-              <span class="node-number">02</span>
-              <span class="core-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
-              <strong>Service core</strong>
-              <small>Java / Spring Boot</small>
-            </div>
-
-            <div class="system-node node-event">
-              <span class="node-number">03</span>
-              <strong>Event stream</strong>
-              <small>Apache Kafka</small>
-            </div>
-
-            <div class="system-node node-data">
-              <span class="node-number">04</span>
-              <strong>Persistence</strong>
-              <small>MySQL / JPA</small>
-            </div>
-
-            <div class="system-note note-contract"><span>API</span><b>contracts</b></div>
-            <div class="system-note note-state"><span>data</span><b>integrity</b></div>
-          </div>
-
-          <div class="system-map-footer">
-            <span><i>01</i> Explicit contracts</span>
-            <span><i>02</i> Observable flow</span>
-            <span><i>03</i> Durable state</span>
-          </div>
-        </figure>
+    <section id="top" class="cover" aria-labelledby="hero-title">
+      <div class="cover-copy">
+        <p class="discipline">Java backend engineer</p>
+        <h1 id="hero-title">Puneeth <em>R.</em></h1>
+        <p class="intro">I build Java and Spring Boot services for banking and lending.</p>
+        <div class="cover-actions"><a class="solid" href="#java-cache-case-study">Explore the cache case study</a><button type="button" data-resume-open>View résumé</button></div>
       </div>
+      <figure class="portrait"><div class="portrait-image"><img src="assets/puneeth.webp" alt="Puneeth R" width="850" height="850"></div><figcaption><span>Puneeth R</span><span>Bengaluru, India</span></figcaption></figure>
     </section>
-
-    <section class="section experience" id="experience" aria-labelledby="experience-title">
-      <div class="section-shell experience-layout">
-        <div class="experience-intro" data-reveal>
-          <p class="section-label">01 / Experience</p>
-          <h2 id="experience-title">Backend work.<br><span>Banking context.</span></h2>
-          <p>4+ years at Sensei Technologies, contributing to enterprise Java applications and core banking and lending workflows.</p>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-entry" data-reveal>
-            <div class="timeline-marker" aria-hidden="true"><span></span></div>
-            <div class="role-meta">
-              <span class="role-date">Jul 2022 — Present</span>
-              <span>Bengaluru, India · Full-time</span>
-            </div>
-            <h3>Software Engineer</h3>
-            <p class="company">Sensei Technologies Pvt. Ltd.</p>
-            <p class="role-summary">Contributing to Encore Banking, a core banking and lending platform, with a focus on backend workflows, data performance, and service reliability.</p>
-            <ul class="role-details">
-              <li>Contributed to loan disbursements, repayments, prepayments, pre-closures, and transaction reversals.</li>
-              <li>Worked on end-of-day batch processing, including interest calculations, demand generation, and banking date management.</li>
-              <li>Optimized MySQL query paths through indexing, query restructuring, and schema improvements.</li>
-              <li>Integrated Kafka messaging and applied Resilience4j circuit breaker and retry patterns.</li>
-            </ul>
-            <div class="role-stack"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>MySQL</span><span>Resilience4j</span></div>
-          </article>
-
-          <article class="timeline-entry timeline-entry-past" data-reveal>
-            <div class="timeline-marker" aria-hidden="true"><span></span></div>
-            <div class="role-meta">
-              <span class="role-date">Mar 2022 — Jun 2022</span>
-              <span>Bengaluru, India · Internship</span>
-            </div>
-            <h3>Software Engineer Intern</h3>
-            <p class="company">Sensei Technologies Pvt. Ltd.</p>
-            <p class="role-summary">Built a foundation in Java application development, object-relational mapping, database constraints, and client-to-service integration.</p>
-            <ul class="role-details">
-              <li>Worked with ORM patterns and relational database fundamentals.</li>
-              <li>Developed frontend components and connected them to Java backend services.</li>
-            </ul>
-            <div class="role-stack"><span>Java</span><span>AngularJS</span><span>REST</span><span>Databases</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="section projects" id="projects" aria-labelledby="projects-title">
       <div class="section-shell">
         <div class="section-heading projects-heading" data-reveal>
-          <p class="section-label">02 / Backend projects</p>
-          <h2 id="projects-title">Architecture you can inspect.</h2>
+          <p class="section-label">Backend projects</p>
+          <h2 id="projects-title">Selected backend work</h2>
           <p>Backend projects exploring concurrency, service boundaries, and API design, with public source and private case studies clearly identified.</p>
         </div>
 
@@ -244,6 +116,12 @@
               <div class="cache-results">
                 <span><i class="result-dot hit"></i> Valid entry <b>HIT</b></span>
                 <span><i class="result-dot miss"></i> Expired / absent <b>MISS</b></span>
+              </div>
+              <div class="queue-demo">
+                <p>Example eviction order</p>
+                <ol aria-label="Cache keys, most recent first" data-queue><li>A</li><li>B</li><li>C</li></ol>
+                <button type="button" data-cache-read>Read key C</button>
+                <p aria-live="polite" data-queue-status>A is most recent. C is next for eviction.</p>
               </div>
               <div class="ttl-rail"><span>TTL WINDOW</span><i></i><b>expiry check</b></div>
             </div>
@@ -318,10 +196,56 @@
       </div>
     </section>
 
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-shell experience-layout">
+        <div class="experience-intro" data-reveal>
+          <p class="section-label">Experience</p>
+          <h2 id="experience-title">Banking &amp; lending</h2>
+          <p>4+ years at Sensei Technologies, contributing to enterprise Java applications and core banking and lending workflows.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-entry" data-reveal>
+            <div class="timeline-marker" aria-hidden="true"><span></span></div>
+            <div class="role-meta">
+              <span class="role-date">Jul 2022 — Present</span>
+              <span>Bengaluru, India · Full-time</span>
+            </div>
+            <h3>Software Engineer</h3>
+            <p class="company">Sensei Technologies Pvt. Ltd.</p>
+            <p class="role-summary">Contributing to Encore Banking, a core banking and lending platform, with a focus on backend workflows, data performance, and service reliability.</p>
+            <ul class="role-details">
+              <li>Contributed to loan disbursements, repayments, prepayments, pre-closures, and transaction reversals.</li>
+              <li>Worked on end-of-day batch processing, including interest calculations, demand generation, and banking date management.</li>
+              <li>Optimized MySQL query paths through indexing, query restructuring, and schema improvements.</li>
+              <li>Integrated Kafka messaging and applied Resilience4j circuit breaker and retry patterns.</li>
+            </ul>
+            <div class="role-stack"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>MySQL</span><span>Resilience4j</span></div>
+          </article>
+
+          <article class="timeline-entry timeline-entry-past" data-reveal>
+            <div class="timeline-marker" aria-hidden="true"><span></span></div>
+            <div class="role-meta">
+              <span class="role-date">Mar 2022 — Jun 2022</span>
+              <span>Bengaluru, India · Internship</span>
+            </div>
+            <h3>Software Engineer Intern</h3>
+            <p class="company">Sensei Technologies Pvt. Ltd.</p>
+            <p class="role-summary">Built a foundation in Java application development, object-relational mapping, database constraints, and client-to-service integration.</p>
+            <ul class="role-details">
+              <li>Worked with ORM patterns and relational database fundamentals.</li>
+              <li>Developed frontend components and connected them to Java backend services.</li>
+            </ul>
+            <div class="role-stack"><span>Java</span><span>AngularJS</span><span>REST</span><span>Databases</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section ai-projects" id="ai-projects" aria-labelledby="ai-projects-title">
       <div class="section-shell">
         <div class="section-heading projects-heading" data-reveal>
-          <p class="section-label">03 / AI projects</p>
+          <p class="section-label">AI projects</p>
           <h2 id="ai-projects-title">Agents with a purpose.</h2>
           <p>Research, browser tools, and MCP integrations. Focused portfolio projects with their current scope clearly shown.</p>
         </div>
@@ -388,7 +312,7 @@
       <div class="section-shell">
         <div class="section-heading heading-split" data-reveal>
           <div>
-            <p class="section-label">04 / Toolkit</p>
+            <p class="section-label">Toolkit</p>
             <h2 id="skills-title">A focused backend toolkit.</h2>
           </div>
           <p>The technologies I use to build APIs, connect services, and work with data.</p>
@@ -443,7 +367,7 @@
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="section-shell about-layout">
         <div class="about-statement" data-reveal>
-          <p class="section-label">05 / About</p>
+          <p class="section-label">About</p>
           <h2 id="about-title">Engineering with context.</h2>
           <p>I'm Puneeth, a Java Backend Engineer based in Bengaluru. My work connects banking domain knowledge with clear APIs, reliable service communication, and thoughtful data design.</p>
           <p>Experience with Angular and delivery workflows helps me follow a feature from the interface through to its service, database, and release.</p>
@@ -460,7 +384,7 @@
     <section class="section credentials" id="credentials" aria-labelledby="credentials-title">
       <div class="section-shell credentials-layout">
         <div data-reveal>
-          <p class="section-label">06 / Continued learning</p>
+          <p class="section-label">Continued learning</p>
           <h2 id="credentials-title">Continuous learning.</h2>
         </div>
         <article class="credential" data-reveal>
@@ -493,7 +417,7 @@
       <div class="contact-grid-pattern" aria-hidden="true"></div>
       <div class="section-shell contact-shell">
         <div class="contact-copy" data-reveal>
-          <p class="section-label">07 / Contact</p>
+          <p class="section-label">Contact</p>
           <h2 id="contact-title">Let's talk<br><span>backend.</span></h2>
           <p>I'm open to Java backend engineering roles where banking domain knowledge, reliable APIs, and thoughtful systems design matter.</p>
           <a class="button button-accent magnetic" href="mailto:puneethr1954@gmail.com">Email Puneeth <span aria-hidden="true">↗</span></a>
@@ -539,14 +463,14 @@
 
       <footer class="resume-modal-footer">
         <span><i aria-hidden="true"></i> Privacy-safe preview</span>
-        <span>Java · Spring Boot · Microservices · Fintech</span>
+        <a href="assets/Puneeth_R_Resume_Public.pdf" download>Download résumé PDF</a>
       </footer>
     </div>
   </dialog>
 
   <footer class="site-footer">
     <div>
-      <span class="brand-mark" aria-hidden="true">PR</span>
+      <span class="brand-mark" aria-hidden="true">pr.</span>
       <span>Puneeth R · Java Backend Engineer</span>
     </div>
     <p>© 2026 · Bengaluru, India <span class="footer-visits">· <span data-visitor-count>—</span> visits</span></p>
