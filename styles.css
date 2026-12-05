@@ -3145,6 +3145,115 @@ svg {
   .hero-actions .button { justify-content: center; text-align: center; white-space: normal; }
 }
 
+/* Keep navigation readable over both the dark hero and the light sections. */
+.site-header:not(.is-scrolled) {
+  background: var(--paper-soft);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Editorial hero: one lead action, with a numbered engineering plate. */
+.hero-editorial {
+  --hero-fg: #f8f4ea;
+  --hero-muted: #c0bfb4;
+  --hero-accent: #ffab85;
+  background: #1b1c17;
+  color: var(--hero-fg);
+}
+.hero-editorial .hero-grid {
+  background-image: linear-gradient(rgba(248,244,234,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(248,244,234,.07) 1px, transparent 1px);
+  mask-image: linear-gradient(135deg, transparent 14%, black 80%);
+}
+.hero-editorial .hero-shell { align-items: center; }
+.hero-editorial .hero-kicker {
+  background: none;
+  border: 0;
+  color: var(--hero-muted);
+  padding: 0;
+  margin-bottom: clamp(1.25rem, 3vw, 2.4rem);
+}
+.hero-editorial .kicker-divider { background: var(--hero-accent); }
+.hero-editorial .hero-title { color: var(--hero-fg); font-size: clamp(4.25rem, 9.5vw, 9rem); }
+.hero-period { color: var(--hero-accent); }
+.hero-role {
+  margin: .55rem 0 0;
+  color: var(--hero-fg);
+  font-size: clamp(1.25rem, 2.3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+.hero-editorial .hero-intro { color: var(--hero-muted); max-width: 46ch; }
+.hero-editorial .button { border-radius: 6px; }
+.hero-editorial .button-primary { background: var(--hero-accent); color: #201a16; }
+.hero-editorial .button-primary:hover { background: #ffc5aa; }
+.hero-editorial .button-secondary { border-color: #8e8c80; color: var(--hero-fg); }
+.hero-editorial .button-secondary:hover { background: #36372e; }
+.hero-editorial :is(a, button):focus-visible { outline: 2px solid var(--hero-accent); outline-offset: 4px; }
+.hero-editorial .hero-meta { grid-template-columns: max-content minmax(0,1fr); max-width: 32rem; border-color: #65665a; }
+.hero-editorial .meta-label { color: var(--hero-muted); }
+.hero-editorial .meta-value { color: var(--hero-fg); }
+.hero-editorial .status-value i { background: var(--hero-accent); box-shadow: none; }
+
+.hero-plate {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1.25rem, 3.2vw, 2.75rem);
+  color: #f8f4ea;
+  background: #272821;
+  border: 1px solid #66675c;
+  border-top: 2px solid var(--hero-accent);
+  border-radius: 8px;
+  box-shadow: 0 24px 64px rgba(0,0,0,.24);
+}
+.hero-plate-heading {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .55rem 1rem;
+  color: var(--hero-muted);
+  font: .72rem/1.45 var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.hero-plate-heading strong {
+  grid-column: 1 / -1;
+  margin: .65rem 0 .3rem;
+  color: var(--hero-fg);
+  font: 700 clamp(1.5rem, 2.8vw, 2.6rem)/1.06 var(--font-sans);
+  text-transform: none;
+  letter-spacing: -.045em;
+}
+.hero-plate-flow { margin: 1.2rem 0; padding: 0; list-style: none; }
+.hero-plate-flow li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: .65rem;
+  padding-block: .85rem;
+  border-top: 1px solid #58594f;
+  line-height: 1.42;
+}
+.hero-plate-flow li:last-child { border-bottom: 1px solid #58594f; }
+.hero-plate-index { color: var(--hero-accent); font: .75rem var(--font-mono); }
+.hero-plate-flow code { font-family: var(--font-mono); overflow-wrap: anywhere; }
+.hero-plate-note { margin: 0; color: var(--hero-muted); font-size: .875rem; }
+#java-cache-case-study:target { border-top-color: var(--accent-dark); }
+
+@media (max-width: 900px) {
+  .hero-editorial .hero-shell { gap: 2rem; }
+  .hero-editorial .hero-title { font-size: clamp(3.5rem, 12vw, 7rem); }
+}
+@media (max-width: 480px) {
+  .hero-editorial .hero-title { font-size: clamp(2.8rem, 12.6vw, 4rem); }
+  .hero-editorial .hero-intro { margin-top: 1rem; }
+  .hero-plate-heading { grid-template-columns: 1fr; }
+  .hero-plate-heading strong { margin-top: .2rem; }
+}
+@media print {
+  .hero-editorial, .hero-plate { background: #fff; color: #111; }
+  .hero-editorial :is(.hero-title,.hero-period,.hero-role,.hero-intro,.hero-kicker,.meta-label,.meta-value),
+  .hero-plate :is(.hero-plate-heading,.hero-plate-heading strong,.hero-plate-index,.hero-plate-note) { color: #111; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
