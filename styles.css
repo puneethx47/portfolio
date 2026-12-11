@@ -1404,6 +1404,14 @@ svg {
   line-height: 1.75;
 }
 
+.ai-project-card h3:first-child {
+  margin-top: 0;
+}
+
+.ai-project-card h3:first-child + .ai-project-summary {
+  padding-bottom: 1.5rem;
+}
+
 .ai-project-features {
   margin: 1.5rem 0 2rem;
   padding-left: 1.15rem;

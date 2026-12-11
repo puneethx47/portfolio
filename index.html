@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261203-case-study">
+  <link rel="stylesheet" href="styles.css?v=20261211-ai-projects">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Puneeth R — Java Backend Engineer">
@@ -323,7 +323,7 @@
         <div class="section-heading projects-heading" data-reveal>
           <p class="section-label">03 / AI projects</p>
           <h2 id="ai-projects-title">Agents with a purpose.</h2>
-          <p>Research, browser tools, and MCP integrations. Focused portfolio projects with their current scope clearly shown.</p>
+          <p>Eight agent applications and a UI design skill. The applications use code from <a href="https://github.com/ed-donner/agents">Ed Donner’s agents course</a>. I maintain their local configuration, packaging and documentation.</p>
         </div>
 
         <div class="ai-project-grid">
@@ -341,7 +341,8 @@
             </ul>
             <div class="ai-project-footer">
               <div class="tech-row"><span>Python</span><span>MCP</span><span>FastAPI</span><span>TypeScript</span></div>
-              <p class="project-access">Private source · local dashboard and API verified</p>
+              <p class="project-access">Local dashboard and API verified</p>
+              <a class="project-link" href="https://github.com/puneethx47/mcp-trading-simulator" target="_blank" rel="noopener noreferrer" aria-label="MCP Trading Simulator private repository on GitHub">Private repository <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
@@ -359,7 +360,8 @@
             </ul>
             <div class="ai-project-footer">
               <div class="tech-row"><span>Python</span><span>OpenAI Agents SDK</span><span>Gradio</span></div>
-              <p class="project-access">Private source · end-to-end validation in progress</p>
+              <p class="project-access">End-to-end validation in progress</p>
+              <a class="project-link" href="https://github.com/puneethx47/deep-research-assistant" target="_blank" rel="noopener noreferrer" aria-label="Deep Research Assistant private repository on GitHub">Private repository <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
@@ -377,7 +379,62 @@
             </ul>
             <div class="ai-project-footer">
               <div class="tech-row"><span>LangGraph</span><span>Playwright</span><span>Python</span></div>
-              <p class="project-access">Private source · browser-task verification in progress</p>
+              <p class="project-access">Browser-task verification in progress</p>
+              <a class="project-link" href="https://github.com/puneethx47/browser-sidekick-agent" target="_blank" rel="noopener noreferrer" aria-label="Browser Sidekick private repository on GitHub">Private repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="ai-project-card" aria-labelledby="career-ai-assistant-title" data-reveal>
+            <h3 id="career-ai-assistant-title">Career AI Assistant</h3>
+            <p class="ai-project-summary">Answers questions about a professional profile using a written summary and an optional LinkedIn PDF. Visitors can ask a follow-up question or leave their contact details in the chat.</p>
+            <div class="ai-project-footer">
+              <div class="tech-row"><span>Python</span><span>OpenAI</span><span>Gradio</span><span>pypdf</span></div>
+              <a class="project-link" href="https://github.com/puneethx47/career-ai-assistant" target="_blank" rel="noopener noreferrer" aria-label="Career AI Assistant private repository on GitHub">Private repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="ai-project-card" aria-labelledby="sales-outreach-agents-title" data-reveal>
+            <h3 id="sales-outreach-agents-title">Sales Outreach Agents</h3>
+            <p class="ai-project-summary">Drafts outreach emails from a sales brief and routes them through review. The notebooks show how to switch models, check structured responses and deliver a reviewed draft through SendGrid.</p>
+            <div class="ai-project-footer">
+              <div class="tech-row"><span>Python</span><span>OpenAI Agents SDK</span><span>SendGrid</span></div>
+              <a class="project-link" href="https://github.com/puneethx47/sales-outreach-agents" target="_blank" rel="noopener noreferrer" aria-label="Sales Outreach Agents private repository on GitHub">Private repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="ai-project-card" aria-labelledby="ai-stock-researcher-title" data-reveal>
+            <h3 id="ai-stock-researcher-title">AI Stock Researcher</h3>
+            <p class="ai-project-summary">Finds trending companies, compares candidates and writes a report explaining the selection. The pipeline saves the report and its research memory locally.</p>
+            <div class="ai-project-footer">
+              <div class="tech-row"><span>Python</span><span>CrewAI</span><span>Serper</span></div>
+              <a class="project-link" href="https://github.com/puneethx47/ai-stock-researcher" target="_blank" rel="noopener noreferrer" aria-label="AI Stock Researcher private repository on GitHub">Private repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="ai-project-card" aria-labelledby="ai-engineering-team-title" data-reveal>
+            <h3 id="ai-engineering-team-title">AI Engineering Team</h3>
+            <p class="ai-project-summary">Takes a software brief through design, implementation and testing with specialized agents. The repository includes Docker-based code execution and runnable account-management examples.</p>
+            <div class="ai-project-footer">
+              <div class="tech-row"><span>Python</span><span>CrewAI</span><span>Docker</span></div>
+              <a class="project-link" href="https://github.com/puneethx47/ai-engineering-team" target="_blank" rel="noopener noreferrer" aria-label="AI Engineering Team private repository on GitHub">Private repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="ai-project-card" aria-labelledby="autogen-agent-factory-title" data-reveal>
+            <h3 id="autogen-agent-factory-title">AutoGen Agent Factory</h3>
+            <p class="ai-project-summary">Generates specialized Python agents, connects them over gRPC and saves the business ideas they produce during a batch run.</p>
+            <div class="ai-project-footer">
+              <div class="tech-row"><span>Python</span><span>AutoGen</span><span>gRPC</span></div>
+              <a class="project-link" href="https://github.com/puneethx47/autogen-agent-factory" target="_blank" rel="noopener noreferrer" aria-label="AutoGen Agent Factory private repository on GitHub">Private repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="ai-project-card" aria-labelledby="puneeth-ui-builder-title" data-reveal>
+            <h3 id="puneeth-ui-builder-title">Puneeth UI Builder</h3>
+            <p class="ai-project-summary">An agent skill for designing and reviewing web and mobile interfaces. It starts with the screen’s primary task and guides decisions about layout, typography, colour and motion.</p>
+            <div class="ai-project-footer">
+              <div class="tech-row"><span>Agent skill</span><span>Markdown</span></div>
+              <a class="project-link" href="https://github.com/puneethx47/Puneeth-ui-builder" target="_blank" rel="noopener noreferrer" aria-label="Puneeth UI Builder private repository on GitHub">Private repository <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
