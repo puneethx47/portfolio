@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171813">
+  <meta name="theme-color" content="#2b1c17">
   <meta name="description" content="Puneeth R is a Java Backend Engineer in Bengaluru with 4+ years of experience in Spring Boot, banking APIs, microservices, Kafka, and SQL.">
   <meta name="author" content="Puneeth R">
   <meta name="robots" content="index, follow">
@@ -12,10 +12,8 @@
   <!-- Update this canonical URL if the portfolio moves to a different deployment domain. -->
   <link rel="canonical" href="https://puneethx47.github.io/portfolio/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261203-case-study">
+  <link rel="preload" as="font" type="font/woff2" href="assets/manrope-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=20261212">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Puneeth R — Java Backend Engineer">
@@ -50,509 +48,297 @@
 }
   </script>
 
-  <script defer src="script.js?v=20261107-cursor"></script>
+  <script defer src="script.js?v=20261212"></script>
 </head>
 <body>
-  <div class="cursor" aria-hidden="true" data-cursor>
-    <span class="cursor-ring"></span>
-    <span class="cursor-dot"></span>
-  </div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header" data-header>
-    <nav class="nav-shell" aria-label="Primary navigation">
+  <header class="site-header">
+    <nav class="wrap" aria-label="Primary">
       <a class="brand" href="#top" aria-label="Puneeth R — back to top">
-        <span class="brand-mark" aria-hidden="true">PR</span>
-        <span class="brand-name">Puneeth R</span>
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor" aria-hidden="true">
+          <path d="M16 1 31 9 16 17 1 9Z M1 16l4.5-2.4L16 19.2l10.5-5.6L31 16l-15 8Z M1 23l4.5-2.4L16 26.2l10.5-5.6L31 23l-15 8Z"/>
+        </svg>
+        Puneeth R
       </a>
-
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu" data-menu-toggle>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
         <span></span><span></span>
       </button>
-
-      <div class="nav-menu" id="nav-menu" data-nav-menu>
-        <div class="nav-links">
-          <a href="#experience" data-nav-link>Experience</a>
-          <a href="#projects" data-nav-link>Backend</a>
-          <a href="#ai-projects" data-nav-link>AI Projects</a>
-          <a href="#skills" data-nav-link>Toolkit</a>
-          <a href="#about" data-nav-link>About</a>
-          <button class="nav-resume-trigger" type="button" data-resume-open>Résumé</button>
-        </div>
-        <a class="nav-cta" href="#contact" data-nav-link>Get in touch <span aria-hidden="true">↗</span></a>
+      <div id="nav-menu" class="nav-menu">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#ai-projects">AI</a>
+        <a href="#skills">Toolkit</a>
+        <a href="#about">About</a>
+        <button type="button" data-resume-open aria-haspopup="dialog">Résumé</button>
+        <a href="#contact" class="button contact-button" aria-label="Get in touch — Contact">Get in touch <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
 
-  <main id="main-content">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
-      <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
-
-      <div class="hero-shell">
-        <div class="hero-copy">
-          <div class="hero-kicker" data-hero-item>
-            <span>Puneeth R</span>
-            <span class="kicker-divider" aria-hidden="true"></span>
-            <span>Java Backend Engineer</span>
-          </div>
-
-          <h1 class="hero-title" id="hero-title">
-            <span class="title-line"><span>Java backend.</span></span>
-            <span class="title-line title-line-accent"><span>Banking expertise.</span></span>
-          </h1>
-
-          <p class="hero-intro" data-hero-item>I build Java and Spring Boot services for banking and lending.</p>
-
-          <div class="hero-actions" data-hero-item>
-            <a class="button button-primary magnetic" href="#java-cache-case-study">See the Java cache case study <span aria-hidden="true">↓</span></a>
-            <button class="button button-secondary magnetic" type="button" data-resume-open>View résumé <span aria-hidden="true">↗</span></button>
-          </div>
-
-          <div class="hero-meta" data-hero-item>
-            <div>
-              <span class="meta-label">Based in</span>
-              <span class="meta-value">Bengaluru, India</span>
-            </div>
-            <div>
-              <span class="meta-label">Experience</span>
-              <span class="meta-value">4+ years</span>
-            </div>
-            <div class="meta-status">
-              <span class="meta-label">Current status</span>
-              <span class="meta-value status-value"><i aria-hidden="true"></i> Open to backend roles</span>
-            </div>
-          </div>
+  <main id="main-content" tabindex="-1">
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="availability">Open to backend roles <span>Bengaluru, India</span></p>
+        <h1 id="hero-title">Java backend<br><span>engineer.</span></h1>
+        <p class="intro">I’ve spent 4+ years building banking and lending services with Spring Boot, Kafka and MySQL, from loan disbursements to repayments.</p>
+        <div class="hero-actions">
+          <a class="button" href="#java-cache-case-study">View cache case study <span aria-hidden="true">↓</span></a>
+          <button class="resume-button" type="button" data-resume-open aria-haspopup="dialog">
+            <svg width="18" height="20" viewBox="0 0 18 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+              <path d="M2.5 1.5h8l5 5v12h-13z M10.5 1.5v5h5 M5.5 10.5h7m-7 3h5"/>
+            </svg>
+            View résumé
+          </button>
         </div>
-
-        <figure class="system-map" aria-labelledby="system-map-title" data-system-map>
-          <figcaption class="system-map-header">
-            <span class="diagram-index">BACKEND / 01</span>
-            <span id="system-map-title">Request-to-event flow</span>
-            <span class="diagram-live">Architecture sketch</span>
-          </figcaption>
-
-          <div class="system-stage">
-            <div class="flow-line flow-line-a" aria-hidden="true"><span></span></div>
-            <div class="flow-line flow-line-b" aria-hidden="true"><span></span></div>
-            <div class="flow-line flow-line-c" aria-hidden="true"><span></span></div>
-
-            <div class="system-node node-client">
-              <span class="node-number">01</span>
-              <strong>Request</strong>
-              <small>REST / JSON</small>
-            </div>
-
-            <div class="system-node node-core">
-              <span class="node-number">02</span>
-              <span class="core-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
-              <strong>Service core</strong>
-              <small>Java / Spring Boot</small>
-            </div>
-
-            <div class="system-node node-event">
-              <span class="node-number">03</span>
-              <strong>Event stream</strong>
-              <small>Apache Kafka</small>
-            </div>
-
-            <div class="system-node node-data">
-              <span class="node-number">04</span>
-              <strong>Persistence</strong>
-              <small>MySQL / JPA</small>
-            </div>
-
-            <div class="system-note note-contract"><span>API</span><b>contracts</b></div>
-            <div class="system-note note-state"><span>data</span><b>integrity</b></div>
-          </div>
-
-          <div class="system-map-footer">
-            <span><i>01</i> Explicit contracts</span>
-            <span><i>02</i> Observable flow</span>
-            <span><i>03</i> Durable state</span>
-          </div>
-        </figure>
       </div>
+
+      <figure class="flow" aria-label="Backend architecture">
+        <svg viewBox="0 0 568 486" role="img" aria-labelledby="flow-title flow-description">
+          <title id="flow-title">From request to storage</title>
+          <desc id="flow-description">A REST request reaches a Java and Spring Boot service. Kafka carries events and MySQL stores data through JPA.</desc>
+          <defs>
+            <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+              <circle cx="1" cy="1" r="1" fill="var(--line)"/>
+            </pattern>
+            <g id="layer" stroke="var(--drawing)" stroke-width="1.6" stroke-linejoin="round">
+              <path fill="var(--side)" d="M-153 0v13q0 6 10 11L-14 87q14 7 28 0l129-63q10-5 10-11V0Z"/>
+              <path fill="var(--face)" d="M-143-11-14-74q14-7 28 0l129 63q20 11 0 22L14 74q-14 7-28 0l-129-63q-20-11 0-22Z"/>
+              <path d="M0 77.5v12" fill="none"/>
+            </g>
+            <g id="leader">
+              <path d="M0 0H58" stroke="var(--diagram-line)" stroke-width="1.5"/>
+              <circle r="4" fill="var(--accent)"/>
+            </g>
+          </defs>
+          <rect width="354" height="484" fill="url(#dots)"/>
+          <g transform="translate(179 85)">
+            <g stroke="var(--diagram-line)" stroke-width="1.4" stroke-dasharray="4 5">
+              <path d="M-153 0v303M153 0v303M0 0v303"/>
+            </g>
+            <g transform="translate(0 303)" class="storage">
+              <use href="#layer"/>
+              <g class="symbol" transform="translate(0 7)" stroke="var(--paper)">
+                <ellipse cy="0" rx="24" ry="10"/>
+                <path d="M-24 0v24a24 10 0 0 0 48 0V0M-24 12a24 10 0 0 0 48 0"/>
+              </g>
+            </g>
+            <g transform="translate(0 202)">
+              <use href="#layer"/>
+              <g class="symbol" transform="translate(0 7)">
+                <circle cx="-18" cy="14" r="8"/><circle cx="16" cy="-3" r="6"/><circle cx="25" cy="15" r="6"/><circle cx="15" cy="33" r="6"/>
+                <path d="M-11 10 10 0M-10 14l29 1M-11 18l21 12"/>
+              </g>
+            </g>
+            <g transform="translate(0 101)" class="service">
+              <use href="#layer"/>
+              <path class="symbol" transform="translate(0 7)" d="M0-10 25 2v24L0 39l-25-13V2Z M-25 2 0 15 25 2M0 15v24" stroke="var(--paper)"/>
+            </g>
+            <use href="#layer"/>
+            <path class="symbol" d="M-18-13-38 0l20 13M18-13 38 0 18 13M8-20-8 20"/>
+            <g transform="translate(153 6)">
+              <use href="#leader"/><use href="#leader" y="101"/><use href="#leader" y="202"/><use href="#leader" y="303"/>
+            </g>
+          </g>
+          <g class="layer-labels" transform="translate(406 87)">
+            <text>Request</text><text class="detail" y="23">REST / JSON</text>
+            <text y="101">Service</text><text class="detail" y="124">Java / Spring Boot</text>
+            <text y="202">Events</text><text class="detail" y="225">Apache Kafka</text>
+            <text y="303">Persistence</text><text class="detail" y="326">MySQL / JPA</text>
+          </g>
+        </svg>
+      </figure>
     </section>
 
-    <section class="section experience" id="experience" aria-labelledby="experience-title">
-      <div class="section-shell experience-layout">
-        <div class="experience-intro" data-reveal>
-          <p class="section-label">01 / Experience</p>
-          <h2 id="experience-title">Backend work.<br><span>Banking context.</span></h2>
-          <p>4+ years at Sensei Technologies, contributing to enterprise Java applications and core banking and lending workflows.</p>
+    <section class="experience dark" id="experience" aria-labelledby="experience-title">
+      <div class="wrap split" data-reveal>
+        <div>
+          <h2 id="experience-title">Experience</h2>
+          <p class="company">Sensei Technologies Pvt. Ltd.</p>
         </div>
-
         <div class="timeline">
-          <article class="timeline-entry" data-reveal>
-            <div class="timeline-marker" aria-hidden="true"><span></span></div>
-            <div class="role-meta">
-              <span class="role-date">Jul 2022 — Present</span>
-              <span>Bengaluru, India · Full-time</span>
-            </div>
-            <h3>Software Engineer</h3>
-            <p class="company">Sensei Technologies Pvt. Ltd.</p>
-            <p class="role-summary">Contributing to Encore Banking, a core banking and lending platform, with a focus on backend workflows, data performance, and service reliability.</p>
-            <ul class="role-details">
-              <li>Contributed to loan disbursements, repayments, prepayments, pre-closures, and transaction reversals.</li>
-              <li>Worked on end-of-day batch processing, including interest calculations, demand generation, and banking date management.</li>
-              <li>Optimized MySQL query paths through indexing, query restructuring, and schema improvements.</li>
-              <li>Integrated Kafka messaging and applied Resilience4j circuit breaker and retry patterns.</li>
+          <article>
+            <div class="role"><h3>Software Engineer</h3><span>Jul 2022 – Present</span></div>
+            <p>I work on Encore Banking, a core banking and lending platform.</p>
+            <ul>
+              <li>Contributed to loan disbursements, repayments, pre-closures and transaction reversals.</li>
+              <li>Worked on end-of-day jobs for interest calculations, demand generation and banking dates.</li>
+              <li>Optimized MySQL queries through indexing and schema changes.</li>
+              <li>Integrated Kafka messaging, circuit breakers and retries.</li>
             </ul>
-            <div class="role-stack"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>MySQL</span><span>Resilience4j</span></div>
+            <!-- TODO: Add verified before-and-after query or batch timings with workload context. -->
+            <p class="stack">Java · Spring Boot · Kafka · MySQL</p>
           </article>
-
-          <article class="timeline-entry timeline-entry-past" data-reveal>
-            <div class="timeline-marker" aria-hidden="true"><span></span></div>
-            <div class="role-meta">
-              <span class="role-date">Mar 2022 — Jun 2022</span>
-              <span>Bengaluru, India · Internship</span>
-            </div>
-            <h3>Software Engineer Intern</h3>
-            <p class="company">Sensei Technologies Pvt. Ltd.</p>
-            <p class="role-summary">Built a foundation in Java application development, object-relational mapping, database constraints, and client-to-service integration.</p>
-            <ul class="role-details">
-              <li>Worked with ORM patterns and relational database fundamentals.</li>
-              <li>Developed frontend components and connected them to Java backend services.</li>
-            </ul>
-            <div class="role-stack"><span>Java</span><span>AngularJS</span><span>REST</span><span>Databases</span></div>
+          <article>
+            <div class="role"><h3>Software Engineer Intern</h3><span>Mar – Jun 2022</span></div>
+            <p>Connected AngularJS components to Java services and worked with object-relational mapping and database constraints.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section projects" id="projects" aria-labelledby="projects-title">
-      <div class="section-shell">
-        <div class="section-heading projects-heading" data-reveal>
-          <p class="section-label">02 / Backend projects</p>
-          <h2 id="projects-title">Architecture you can inspect.</h2>
-          <p>Backend projects exploring concurrency, service boundaries, and API design, with public source and private case studies clearly identified.</p>
+    <section class="wrap section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-reveal>Backend projects</h2>
+      <article class="case-study" id="java-cache-case-study" aria-labelledby="java-cache-title" tabindex="-1" data-reveal>
+        <div>
+          <h3 id="java-cache-title">LRU Cache with TTL</h3>
+          <p>A thread-safe Java cache evicts the least recently used entries at capacity. Each entry has its own expiry time.</p>
+          <h4>Design trade-off</h4>
+          <p>Cache hits update the eviction order, so they take the write lock. That keeps eviction order consistent, but it limits how many reads can run at once.</p>
+          <!-- TODO: Include throughput, p95 and p99 only with a recorded workload API result and its settings. -->
+          <div class="links">
+            <a href="https://github.com/puneethx47/lru-cache">View repository <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/puneethx47/lru-cache#try-the-workload-api">Run the workload <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-
-        <article class="case-study case-study-cache" id="java-cache-case-study" aria-labelledby="java-cache-title" tabindex="-1" data-reveal>
-          <details class="architecture-panel" data-architecture open>
-            <summary>Cache read path<span aria-hidden="true">+</span></summary>
-            <figure class="cache-diagram" aria-labelledby="cache-diagram-title">
-            <figcaption id="cache-diagram-title"><span>CACHE / READ PATH</span><span>Thread-safe access with TTL expiry</span></figcaption>
-            <div class="cache-stage">
-              <div class="cache-request"><span>Cache.get(key)</span><i aria-hidden="true">→</i></div>
-              <div class="cache-core">
-                <div class="cache-ring" aria-hidden="true"><span></span></div>
-                <strong>LRU</strong><small>least recently used</small>
-              </div>
-              <div class="cache-results">
-                <span><i class="result-dot hit"></i> Valid entry <b>HIT</b></span>
-                <span><i class="result-dot miss"></i> Expired / absent <b>MISS</b></span>
-              </div>
-              <div class="ttl-rail"><span>TTL WINDOW</span><i></i><b>expiry check</b></div>
+        <details class="architecture" open>
+          <summary>Cache read path</summary>
+          <figure class="diagram dark" aria-label="A cache read returns a hit for a valid entry and a miss for an expired or absent entry.">
+            <code>Cache.get(key)</code>
+            <div class="branches">
+              <div>Valid entry<strong>Hit</strong></div>
+              <div>Expired or absent<strong>Miss</strong></div>
             </div>
           </figure>
-          </details>
-
-          <div class="case-copy">
-            <div class="case-eyebrow"><span>Caching &amp; concurrency</span><span class="status-chip status-neutral">Public source</span></div>
-            <h3 id="java-cache-title">LRU Cache with TTL</h3>
-            <p class="case-lede">A thread-safe Java cache with least-recently-used eviction, per-entry expiry, and Spring Boot endpoints for asynchronous workload measurement.</p>
-            <dl class="case-facts case-facts-compact">
-              <div><dt>Design trade-off</dt><dd>Cache hits update the eviction order, so they take the write lock. That keeps eviction order consistent, but it limits how many reads can run at once.</dd></div>
-              <div><dt>How to verify</dt><dd>Run the <a class="case-evidence-link" href="https://github.com/puneethx47/lru-cache#try-the-workload-api">documented workload</a> to measure throughput, cache hits and misses, and p50, p95, and p99 latency.</dd></div>
-            </dl>
-            <div class="case-footer">
-              <div class="tech-row"><span>Spring Boot</span><span>Concurrency</span><span>Java</span></div>
-              <a class="project-link" href="https://github.com/puneethx47/lru-cache" target="_blank" rel="noopener noreferrer" aria-label="View the LRU Cache with TTL source code on GitHub">View repository <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="case-study case-study-banking" data-reveal>
-          <div class="case-copy">
-            <div class="case-eyebrow"><span>Banking service architecture</span><span class="status-chip status-neutral">Learning project</span></div>
-            <h3>Banking Microservices</h3>
-            <p class="case-lede">A learning project using EazyBank sample domains: independent accounts, cards, and loans services behind Spring Cloud Gateway, with Docker Compose for local development.</p>
-            <dl class="case-facts case-facts-compact">
-              <div><dt>Architecture</dt><dd>Each service owns its business logic and data. A shared library keeps API response formats consistent.</dd></div>
-              <div><dt>Delivery</dt><dd>Spring Cloud Gateway routes requests to three REST APIs, each backed by its own in-memory H2 database.</dd></div>
-            </dl>
-            <div class="case-footer">
-              <div class="tech-row"><span>Java 21</span><span>Spring Boot</span><span>Docker</span></div>
-              <span class="project-access">Source private · architecture shown here</span>
-            </div>
-          </div>
-
-          <details class="architecture-panel" data-architecture open>
-            <summary>Banking service map<span aria-hidden="true">+</span></summary>
-            <figure class="banking-diagram" aria-labelledby="banking-diagram-title">
-            <figcaption id="banking-diagram-title"><span>BANKING / SERVICE MAP</span><span>Three services. One entry point.</span></figcaption>
-            <div class="banking-stage">
-              <div class="banking-client"><span>REST CLIENT</span><span aria-hidden="true">↓</span></div>
-              <div class="banking-gateway"><small>SPRING CLOUD</small><strong>API Gateway</strong><span>Routes by service prefix</span></div>
-              <div class="banking-services">
-                <div class="banking-service"><strong>Accounts</strong><span>/accounts/api</span><small>H2 · accountsdb</small></div>
-                <div class="banking-service"><strong>Cards</strong><span>/cards/api</span><small>H2 · cardsdb</small></div>
-                <div class="banking-service"><strong>Loans</strong><span>/loans/api</span><small>H2 · loansdb</small></div>
-              </div>
-              <p class="banking-note">Separate domains &amp; data · Shared response contracts</p>
+        </details>
+      </article>
+      <article class="case-study" data-reveal>
+        <div>
+          <h3>Banking Microservices</h3>
+          <p>A Java 21 learning project using EazyBank sample domains. Spring Cloud Gateway routes requests to accounts, cards and loans services. Each runs with its own H2 database.</p>
+          <p class="stack">Spring Boot · Docker Compose</p>
+          <span class="private">Private repo</span>
+        </div>
+        <details class="architecture" open>
+          <summary>Banking service map</summary>
+          <figure class="diagram dark" aria-label="Spring Cloud Gateway directs requests to three independent services.">
+            <code>Spring Cloud Gateway</code>
+            <div class="branches">
+              <div>Accounts</div><div>Cards</div><div>Loans</div>
             </div>
           </figure>
-          </details>
-        </article>
-
-        <div class="supporting-projects" data-reveal>
-          <div class="supporting-heading"><p class="section-label">Frontend studies</p><p>Smaller projects exploring API-driven interfaces and desktop UI behavior.</p></div>
-
-          <a class="supporting-project" href="https://github.com/puneethx47/portfolio" target="_blank" rel="noopener noreferrer" aria-label="View this portfolio's source code on GitHub">
-            <span class="supporting-number">01</span>
-            <span><strong>This portfolio</strong><small>HTML · CSS · JavaScript</small></span>
-            <p>A responsive static site with accessible navigation, reduced-motion support, and a résumé viewer.</p>
-            <i aria-hidden="true">↗</i>
-          </a>
-
-          <a class="supporting-project" href="https://github.com/puneethx47/mac-basic-calculator" target="_blank" rel="noopener noreferrer" aria-label="View the macOS native-style calculator source code on GitHub">
-            <span class="supporting-number">02</span>
-            <span><strong>macOS Native-Style Calculator</strong><small>Electron · JavaScript</small></span>
-            <p>A compact desktop calculator with basic arithmetic and a macOS-style interface.</p>
-            <i aria-hidden="true">↗</i>
-          </a>
-        </div>
-      </div>
+        </details>
+      </article>
     </section>
 
-    <section class="section ai-projects" id="ai-projects" aria-labelledby="ai-projects-title">
-      <div class="section-shell">
-        <div class="section-heading projects-heading" data-reveal>
-          <p class="section-label">03 / AI projects</p>
-          <h2 id="ai-projects-title">Agents with a purpose.</h2>
-          <p>Research, browser tools, and MCP integrations. Focused portfolio projects with their current scope clearly shown.</p>
-        </div>
-
+    <section class="ai section" id="ai-projects" aria-labelledby="ai-projects-title">
+      <div class="wrap" data-reveal>
+        <h2 id="ai-projects-title">AI projects</h2>
+        <p class="attribution">Eight apps adapted from <a href="https://github.com/ed-donner/agents">Ed Donner’s course</a>.</p>
         <div class="ai-project-grid">
-          <article class="ai-project-card ai-project-featured" aria-labelledby="ai-trading-title" data-reveal>
-            <div class="ai-project-top">
-              <span class="ai-project-index">AI / 01</span>
-              <span class="status-chip">Local simulation verified</span>
-            </div>
-            <h3 id="ai-trading-title">MCP Trading Simulator</h3>
-            <p class="ai-project-summary">A trading simulation that brings account and market services together with a read-only API and two dashboard interfaces.</p>
-            <ul class="ai-project-features">
-              <li>Simulated balances, holdings, and transaction history</li>
-              <li>MCP services and a FastAPI backend</li>
-              <li>Dashboard access separate from agent execution</li>
-            </ul>
-            <div class="ai-project-footer">
-              <div class="tech-row"><span>Python</span><span>MCP</span><span>FastAPI</span><span>TypeScript</span></div>
-              <p class="project-access">Private source · local dashboard and API verified</p>
-            </div>
+          <article class="ai-project-card">
+            <h3>MCP Trading Simulator</h3>
+            <p>Two dashboards show simulated balances, holdings and transactions through a read-only API. The agents run separately.</p>
+            <p class="stack">Python · MCP · FastAPI · TypeScript</p>
+            <span class="private">Private repo</span>
           </article>
-
-          <article class="ai-project-card" aria-labelledby="ai-research-title" data-reveal>
-            <div class="ai-project-top">
-              <span class="ai-project-index">AI / 02</span>
-              <span class="status-chip status-neutral">Prototype</span>
-            </div>
-            <h3 id="ai-research-title">Deep Research Assistant</h3>
-            <p class="ai-project-summary">A multi-agent prototype designed to turn a research question into a search plan, source synthesis, and a structured report.</p>
-            <ul class="ai-project-features">
-              <li>Specialized planning, search, and writing agents</li>
-              <li>Gradio query and report interface</li>
-              <li>Structured research and Markdown output</li>
-            </ul>
-            <div class="ai-project-footer">
-              <div class="tech-row"><span>Python</span><span>OpenAI Agents SDK</span><span>Gradio</span></div>
-              <p class="project-access">Private source · end-to-end validation in progress</p>
-            </div>
+          <article class="ai-project-card">
+            <h3>Deep Research Assistant</h3>
+            <p>Agents plan searches, review sources and turn a question into a Markdown report in a Gradio interface.</p>
+            <p class="stack">Python · OpenAI Agents SDK · Gradio</p>
+            <span class="private">Private repo</span>
           </article>
-
-          <article class="ai-project-card" aria-labelledby="ai-sidekick-title" data-reveal>
-            <div class="ai-project-top">
-              <span class="ai-project-index">AI / 03</span>
-              <span class="status-chip ai-status-progress">In progress</span>
-            </div>
-            <h3 id="ai-sidekick-title">Browser Sidekick</h3>
-            <p class="ai-project-summary">An assistant designed to use browser tools, work through a task, and evaluate its results against user-defined success criteria.</p>
-            <ul class="ai-project-features">
-              <li>LangGraph state and conversation memory</li>
-              <li>Browser, file, and Python tools</li>
-              <li>Iterative evaluation and follow-up</li>
-            </ul>
-            <div class="ai-project-footer">
-              <div class="tech-row"><span>LangGraph</span><span>Playwright</span><span>Python</span></div>
-              <p class="project-access">Private source · browser-task verification in progress</p>
-            </div>
+          <article class="ai-project-card">
+            <h3>Browser Sidekick</h3>
+            <p>A browser assistant uses files and Python tools, remembers earlier steps and checks its work against criteria you set.</p>
+            <p class="stack">LangGraph · Playwright · Python</p>
+            <span class="private">Private repo</span>
           </article>
         </div>
+        <div class="more-heading">
+          <h3 id="more-title">More projects</h3>
+          <button type="button" id="more-toggle" aria-expanded="false" aria-controls="more-projects" hidden>
+            <span>Show more</span><span aria-hidden="true">+</span>
+          </button>
+        </div>
+        <ul id="more-projects" aria-labelledby="more-title">
+          <li><strong>Career AI Assistant</strong><span>Python · OpenAI · Gradio</span><span>Answers profile questions and records contact requests.</span><span class="private">Private repo</span></li>
+          <li><strong>Sales Outreach Agents</strong><span>OpenAI Agents SDK · SendGrid</span><span>Drafts and reviews outreach emails before delivery.</span><span class="private">Private repo</span></li>
+          <li><strong>AI Stock Researcher</strong><span>Python · CrewAI · Serper</span><span>Compares trending companies in a research report.</span><span class="private">Private repo</span></li>
+          <li><strong>AI Engineering Team</strong><span>Python · CrewAI · Docker</span><span>Coordinates design, coding and testing for Python apps.</span><span class="private">Private repo</span></li>
+          <li><strong>AutoGen Agent Factory</strong><span>Python · AutoGen · gRPC</span><span>Creates agents that share ideas over gRPC.</span><span class="private">Private repo</span></li>
+          <li><strong>Puneeth UI Builder</strong><span>Agent skill · Markdown</span><span>Guides interface design and reviews for web and mobile.</span><span class="private">Private repo</span></li>
+          <li><strong>macOS Native-Style Calculator</strong><span>Electron · JavaScript</span><span>Handles basic arithmetic in a desktop interface.</span><a href="https://github.com/puneethx47/mac-basic-calculator" aria-label="Calculator repository">Repository <span aria-hidden="true">↗</span></a></li>
+          <li><strong>This portfolio</strong><span>HTML · CSS · JavaScript</span><span>Showcases my work on a responsive static site.</span><a href="https://github.com/puneethx47/portfolio" aria-label="Portfolio repository">Repository <span aria-hidden="true">↗</span></a></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section expertise" id="skills" aria-labelledby="skills-title">
-      <div class="section-shell">
-        <div class="section-heading heading-split" data-reveal>
+    <section class="wrap section split" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title" data-reveal>Toolkit</h2>
+      <div data-reveal>
+        <dl class="toolkit">
           <div>
-            <p class="section-label">04 / Toolkit</p>
-            <h2 id="skills-title">A focused backend toolkit.</h2>
+            <dt>Backend</dt>
+            <dd><span>Java 8 / 11 / 17</span><span>Spring Boot</span><span>Spring MVC</span><span>Hibernate / JPA</span><span>REST APIs</span><span>Microservices</span><span>Resilience4j</span><span>WebClient</span></dd>
           </div>
-          <p>The technologies I use to build APIs, connect services, and work with data.</p>
-        </div>
-
-        <div class="expertise-grid">
-          <article class="expertise-group expertise-primary" data-reveal>
-            <div class="expertise-top"><span>01</span><h3>Backend systems</h3></div>
-            <p>Service design, application logic, and production-ready REST workflows.</p>
-            <ul><li>Java 8 / 11 / 17</li><li>Spring Boot &amp; Spring MVC</li><li>Hibernate / JPA</li><li>REST API design</li><li>Batch jobs</li></ul>
-          </article>
-
-          <article class="expertise-group" data-reveal>
-            <div class="expertise-top"><span>02</span><h3>Distributed architecture</h3></div>
-            <p>Service boundaries and communication patterns for decoupled systems.</p>
-            <ul><li>Microservices</li><li>Apache Kafka</li><li>Event routing</li><li>Resilience4j</li><li>WebClient</li></ul>
-          </article>
-
-          <article class="expertise-group" data-reveal>
-            <div class="expertise-top"><span>03</span><h3>Data &amp; persistence</h3></div>
-            <p>Relational modeling and query behavior considered as part of application design.</p>
-            <ul><li>MySQL &amp; SQL</li><li>Schema modeling</li><li>Index tuning</li><li>Query analysis</li><li>ORM patterns</li></ul>
-          </article>
-
-          <article class="expertise-group" data-reveal>
-            <div class="expertise-top"><span>04</span><h3>Frontend delivery</h3></div>
-            <p>Client-side experience that supports practical API and product integration.</p>
-            <ul><li>Angular 21</li><li>TypeScript</li><li>JavaScript</li><li>HTML &amp; CSS</li></ul>
-          </article>
-
-          <article class="expertise-group" data-reveal>
-            <div class="expertise-top"><span>05</span><h3>Platforms &amp; delivery</h3></div>
-            <p>Container and pipeline fundamentals for repeatable application delivery.</p>
-            <ul><li>Docker</li><li>Jenkins</li><li>CI/CD workflows</li><li>Git</li></ul>
-          </article>
-
-          <article class="expertise-group" data-reveal>
-            <div class="expertise-top"><span>06</span><h3>Quality practices</h3></div>
-            <p>Feedback loops that keep changes deliberate and behavior verifiable.</p>
-            <ul><li>JUnit</li><li>Postman</li><li>API testing</li><li>Agile delivery</li><li>AI-assisted development with Codex</li></ul>
-          </article>
-        </div>
-
-        <aside class="learning-note" aria-labelledby="learning-title" data-reveal>
-          <p class="section-label">Currently exploring</p>
-          <div><h3 id="learning-title">Spring AI · RAG · MCP</h3><p>Learning how retrieval and tool integration can bring useful AI features into Java backend applications.</p></div>
-          <span class="learning-status">Learning focus</span>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <div class="section-shell about-layout">
-        <div class="about-statement" data-reveal>
-          <p class="section-label">05 / About</p>
-          <h2 id="about-title">Engineering with context.</h2>
-          <p>I'm Puneeth, a Java Backend Engineer based in Bengaluru. My work connects banking domain knowledge with clear APIs, reliable service communication, and thoughtful data design.</p>
-          <p>Experience with Angular and delivery workflows helps me follow a feature from the interface through to its service, database, and release.</p>
-          <p class="about-education">B.E. Mechanical Engineering · The Oxford College of Engineering · 2021</p>
-        </div>
-        <div class="principles" aria-label="How I approach engineering" data-reveal>
-          <article class="principle"><span class="principle-number">01</span><div><h3>Understand the workflow</h3><p>Start with the banking rules, data, and failure paths the service must support.</p></div></article>
-          <article class="principle"><span class="principle-number">02</span><div><h3>Make behavior clear</h3><p>Use explicit API contracts, deliberate service boundaries, and useful feedback.</p></div></article>
-          <article class="principle"><span class="principle-number">03</span><div><h3>Keep learning in code</h3><p>Explore concurrency, caching, and AI integration through focused development projects.</p></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section credentials" id="credentials" aria-labelledby="credentials-title">
-      <div class="section-shell credentials-layout">
-        <div data-reveal>
-          <p class="section-label">06 / Continued learning</p>
-          <h2 id="credentials-title">Continuous learning.</h2>
-        </div>
-        <article class="credential" data-reveal>
-          <div class="credential-mark" aria-hidden="true"><span></span><i></i></div>
           <div>
-            <p>Udemy</p>
-            <h3>Master Microservices with Spring Boot, Docker &amp; Kubernetes</h3>
-            <div class="credential-links">
-              <a href="assets/master-microservices-spring-boot-docker-kubernetes-certificate.pdf" target="_blank" rel="noopener noreferrer" aria-label="View the Master Microservices with Spring Boot, Docker and Kubernetes certificate">View credential <span aria-hidden="true">↗</span></a>
-            </div>
+            <dt>Messaging and Data</dt>
+            <dd><span>Apache Kafka</span><span>MySQL</span><span>SQL</span><span>Schema design</span><span>Index tuning</span></dd>
           </div>
-          <span class="credential-type">Certification</span>
-        </article>
-
-        <article class="credential" data-reveal>
-          <div class="credential-mark" aria-hidden="true"><span></span><i></i></div>
           <div>
-            <p>Udemy</p>
-            <h3>AI Engineer Agentic Track: The Complete Agent &amp; MCP Course</h3>
-            <div class="credential-links">
-              <a href="assets/ai-engineer-agentic-track-certificate.pdf" target="_blank" rel="noopener noreferrer" aria-label="View the AI Engineer Agentic Track certificate">View credential <span aria-hidden="true">↗</span></a>
-            </div>
+            <dt>Frontend</dt>
+            <dd><span>Angular 21</span><span>TypeScript</span><span>JavaScript</span><span>HTML</span><span>CSS</span></dd>
           </div>
-          <span class="credential-type">Certification</span>
-        </article>
+          <div>
+            <dt>Delivery and Quality</dt>
+            <dd><span>Docker</span><span>Jenkins</span><span>CI/CD</span><span>Git</span><span>JUnit</span><span>Postman</span></dd>
+          </div>
+        </dl>
+        <p class="exploring">Currently exploring Spring AI, RAG and MCP.</p>
       </div>
     </section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact-grid-pattern" aria-hidden="true"></div>
-      <div class="section-shell contact-shell">
-        <div class="contact-copy" data-reveal>
-          <p class="section-label">07 / Contact</p>
-          <h2 id="contact-title">Let's talk<br><span>backend.</span></h2>
-          <p>I'm open to Java backend engineering roles where banking domain knowledge, reliable APIs, and thoughtful systems design matter.</p>
-          <a class="button button-accent magnetic" href="mailto:puneethr1954@gmail.com">Email Puneeth <span aria-hidden="true">↗</span></a>
+    <section class="wrap section split about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title" data-reveal>About</h2>
+      <div data-reveal>
+        <p>I’m Puneeth, a Java backend engineer based in Bengaluru. At Sensei Technologies, I work on what happens after a customer takes out a loan, from calculating interest to reversing a payment.</p>
+        <p>My background in Angular and release pipelines helps me trace a feature from the interface through the API, database and deployment.</p>
+        <p>B.E. in Mechanical Engineering · The Oxford College of Engineering · 2021</p>
+        <div class="certifications" id="credentials">
+          <h3>Certifications</h3>
+          <a href="assets/master-microservices-spring-boot-docker-kubernetes-certificate.pdf" aria-label="Master Microservices with Spring Boot, Docker and Kubernetes certificate (PDF)">Master Microservices <span aria-hidden="true">↗</span></a>
+          <a href="assets/ai-engineer-agentic-track-certificate.pdf" aria-label="AI Engineer Agentic Track certificate (PDF)">AI Engineer Agentic Track <span aria-hidden="true">↗</span></a>
         </div>
+      </div>
+    </section>
 
-        <div class="contact-list" data-reveal>
-          <a href="mailto:puneethr1954@gmail.com"><span>Email</span><strong>puneethr1954@gmail.com</strong><i aria-hidden="true">↗</i></a>
-          <a href="https://www.linkedin.com/in/puneethr47/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>linkedin.com/in/puneethr47</strong><i aria-hidden="true">↗</i></a>
-          <a href="https://github.com/puneethx47" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>github.com/puneethx47</strong><i aria-hidden="true">↗</i></a>
-          <button type="button" data-resume-open><span>Résumé</span><strong>View résumé</strong><i aria-hidden="true">↗</i></button>
+    <section class="contact dark" id="contact" aria-labelledby="contact-title">
+      <div class="wrap split" data-reveal>
+        <div>
+          <h2 id="contact-title">Contact</h2>
+          <p>I’m open to Java backend engineering roles.</p>
         </div>
+        <address>
+          <a href="mailto:puneethr1954@gmail.com"><span>Email</span>puneethr1954@gmail.com <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/puneethr47/"><span>LinkedIn</span>linkedin.com/in/puneethr47 <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/puneethx47"><span>GitHub</span>github.com/puneethx47 <span aria-hidden="true">↗</span></a>
+        </address>
       </div>
     </section>
   </main>
-
-  <dialog class="resume-modal" data-resume-modal aria-labelledby="resume-modal-title" aria-describedby="resume-privacy-note">
-    <div class="resume-modal-panel">
-      <header class="resume-modal-header">
-        <div class="resume-modal-title-group">
-          <span class="resume-modal-index">PROFILE / 01</span>
-          <div>
-            <h2 id="resume-modal-title">Puneeth R · Résumé</h2>
-            <p id="resume-privacy-note">Phone number hidden for privacy</p>
-          </div>
-        </div>
-
-        <div class="resume-modal-tools" aria-label="Résumé viewer controls">
-          <button type="button" aria-label="Zoom out résumé" data-resume-zoom-out>−</button>
-          <span data-resume-zoom-label>100%</span>
-          <button type="button" aria-label="Zoom in résumé" data-resume-zoom-in>+</button>
-          <button class="resume-modal-close" type="button" aria-label="Close résumé viewer" data-resume-close>
-            <span aria-hidden="true"></span><span aria-hidden="true"></span>
-          </button>
-        </div>
-      </header>
-
-      <div class="resume-modal-stage" data-resume-stage>
-        <div class="resume-modal-grid" aria-hidden="true"></div>
-        <figure class="resume-image-canvas" data-resume-canvas data-zoom="100">
-          <img src="assets/Puneeth_R_Resume_No_Phone.png?v=20261105-upload" width="1415" height="2000" decoding="async" alt="Puneeth R résumé showing Java backend expertise, banking and lending experience, technical skills, certifications, and education; phone number omitted.">
-        </figure>
-      </div>
-
-      <footer class="resume-modal-footer">
-        <span><i aria-hidden="true"></i> Privacy-safe preview</span>
-        <span>Java · Spring Boot · Microservices · Fintech</span>
-      </footer>
+  <footer class="dark">
+    <div class="wrap">
+      <span>© 2026 Puneeth R</span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
-  </dialog>
-
-  <footer class="site-footer">
-    <div>
-      <span class="brand-mark" aria-hidden="true">PR</span>
-      <span>Puneeth R · Java Backend Engineer</span>
-    </div>
-    <p>© 2026 · Bengaluru, India <span class="footer-visits">· <span data-visitor-count>—</span> visits</span></p>
-    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
 
-  <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
+  <dialog id="resume" aria-labelledby="resume-title">
+    <div class="viewer">
+      <header>
+        <h2 id="resume-title">Puneeth R · Résumé</h2>
+        <button type="button" data-close aria-label="Close résumé" autofocus>×</button>
+      </header>
+      <div class="preview" role="region" aria-label="Résumé preview" tabindex="0">
+        <img loading="lazy" decoding="async" width="1415" height="2000" src="assets/Puneeth_R_Resume_No_Phone.png" alt="Puneeth R résumé showing Java backend expertise, banking and lending experience, technical skills, certifications, and education; phone number omitted.">
+      </div>
+      <div class="viewer-actions">
+        <button type="button" data-zoom-out aria-label="Zoom out">−</button>
+        <output aria-label="Zoom level">100%</output>
+        <button type="button" data-zoom-in aria-label="Zoom in">+</button>
+        <a href="assets/Puneeth_R_Resume_Public.pdf" download="Puneeth_R_Resume.pdf">Download PDF <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
